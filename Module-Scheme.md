@@ -13,7 +13,7 @@ Here is the indicative module scheme for CO536
 | 08 | 14 Nov | Graphs |
 | 09 | 21 Nov | Graph Search | 
 | 10 | 28 Nov | Heuristic Search |
-| 11 | 05 Dec | AI neural networks  | 
+| 11 | 05 Dec | Neural Networks  | 
 | 12 | 12 Dec | Revision + Workshop |
 | **3** | **Weeks** | **CHRISTMAS VACATION** | 
 | T13/U16 | 09 Jan | Workshop |

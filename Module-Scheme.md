@@ -16,7 +16,7 @@ Here is the indicative module scheme for CO536
 | 11 | 05 Dec | Neural Networks  | 
 | 12 | 12 Dec | Revision + Workshop |
 | **3** | **Weeks** | **CHRISTMAS VACATION** | 
-| T13/U16 | 09 Jan | Workshop |
-| T14/U17 | 16 Jan | Workshop |
-| T15/U18 | 23 Jan | Workshop | 
-| U19 | 30 Jan | **CW2 DUE** | 
+| T13/U16 | 09 Jan | Database Search and Harvard Referencing |
+| T14/U17 | 16 Jan | Report Structure: Introduction |
+| T15/U18 | 23 Jan | Report Structure: Final edits | 
+| U19 | 30 Jan | **CW2 DUE on Friday 3rd February 2023 ** | 

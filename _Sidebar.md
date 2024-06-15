@@ -1,5 +1,5 @@
 [🏠 Home Page](https://github.com/NicholasDay1992/CO536-Algorithms-and-Data-Structures/wiki)     
-[📋 Module Scheme](https://github.com/NicholasDay1992/CO536-Algorithms-and-Data-Structures/wiki/Module-Scheme)      
+[📋 Module Scheme]()      
 [📝 CW1 Assessment]()         
 
 #### Exercises

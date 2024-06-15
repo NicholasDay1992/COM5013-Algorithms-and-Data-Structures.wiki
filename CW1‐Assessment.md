@@ -10,7 +10,7 @@
 
 _Please note that tutors will want to view progress made on this assignment in class. This is both an opportunity to provide you with formative feedback before the official submission, and also to confirm authorship. Furthermore, your commit history should show your development and debugging activities. Marks will be lost for failure to provide a commit history._
 
-# Submission practicalities: 
+# Submission Practicalities: 
 Submit a document to TurnItIn that contains the following:
 * The 1000-word report which considers alternative approaches to your scenario and justifies your choices. 
 * Include copy of your source code (for similarity check), adhering to the code quality recommendations 

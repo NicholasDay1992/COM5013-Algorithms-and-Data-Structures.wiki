@@ -33,7 +33,7 @@ Here we explore crucial stages of project development and discuss the best pract
 
 ### Optional Content: DSA in C++ and Java
 If you're looking for more content on other languages, here's some material from other courses:    
-  [Java's Collections Framework](https://youtu.be/i1e11mKB1Ws?si=rzlOFH2j5uLIG2Td)
+  [Java's Collections Framework](https://youtu.be/i1e11mKB1Ws?si=rzlOFH2j5uLIG2Td).   
   [C++ STL]()
 
 

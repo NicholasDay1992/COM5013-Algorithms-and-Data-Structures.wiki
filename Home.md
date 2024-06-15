@@ -21,8 +21,8 @@ With basics down, let's explore some useful libraries to extend what we can do i
   [10 Search & Sort](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
 
 ### Hashing 
-  [11 Hashing I](https://youtu.be/hWrMPeXrzaU)  
-  [12 Hashing II](https://youtu.be/hWrMPeXrzaU)
+  [11 Hashing I - Chaining and Addressing](https://youtu.be/hWrMPeXrzaU)  
+  [12 Hashing II - Cryptography](https://youtu.be/hWrMPeXrzaU)
 
 ### Trees and Graphs
   [13 Trees](https://youtu.be/Lvm1WAh5rJM)  

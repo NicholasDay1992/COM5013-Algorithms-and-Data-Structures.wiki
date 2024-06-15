@@ -10,7 +10,6 @@ Warming up and recapping the basics
   [02 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
 
 ### Elementary Data Structures
-With basics down, let's explore some useful libraries to extend what we can do in Python.  
   [05 Numpy Arrays](https://www.youtube.com/watch?v=Ob_BkERxOFk)  
   [06 Linked Lists](https://www.youtube.com/watch?v=AGCwauR8Pfs).    
   [07 Stacks](https://youtu.be/lutg9UZECz4).   

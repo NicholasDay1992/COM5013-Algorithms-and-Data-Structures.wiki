@@ -11,7 +11,7 @@
 * Please note that tutors will want to view progress made on this assignment in class. This is both an opportunity to provide you with formative feedback before the official submission, and also to confirm authorship. 
 
 # Marking criteria and guidance: 
-## Introduce your chosen scenario **(**5 marks**).  
+## Introduce your chosen scenario (5 marks)  
 You should give a brief introduction to your chosen scenario, including the key features and requirements for users. For your inspiration, examples could be:
 * A ‘contacts’ app that stores details (names, phone numbers, postal address etc), in which users can search via these details.   
 * Email exchange server for an organisation with 500 staff members. 

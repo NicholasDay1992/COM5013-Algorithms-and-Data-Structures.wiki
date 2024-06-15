@@ -1,7 +1,7 @@
 Here is the indicative module scheme for COM5013
 
 
-  01 Python Warmup. 
+  01 Python Warmup
   02 Python Warmup - types. 
   03 Complexity 
 04 Search + Sort algorithms 

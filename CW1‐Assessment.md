@@ -1,4 +1,4 @@
-# Learning Outcomes for COM5013
+# Learning Outcomes for COM5013:
 
 ### 1️⃣: Identify the performance of algorithms when run on a data structure.
 ### 2️⃣: Evaluate which data structures and algorithms are appropriate for a brief.

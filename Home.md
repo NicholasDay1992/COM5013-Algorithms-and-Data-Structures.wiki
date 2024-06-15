@@ -12,7 +12,7 @@ Warming up and recapping the basics
 ### Elementary Data Structures
 With basics down, let's explore some useful libraries to extend what we can do in Python.  
   [05 Numpy Arrays](https://www.youtube.com/watch?v=Ob_BkERxOFk)  
-  [06 Linked Lists](https://www.youtube.com/watch?v=AGCwauR8Pfs) 
+  [06 Linked Lists](https://www.youtube.com/watch?v=AGCwauR8Pfs).    
   [07 Stacks](https://youtu.be/lutg9UZECz4).   
   [08 Queues](https://youtu.be/lutg9UZECz4).   
 
@@ -32,7 +32,7 @@ With basics down, let's explore some useful libraries to extend what we can do i
   [17 Graphs III - Bellman-Ford].   
 
 ### Dynamic Programming
-  [17 Dynamic Programming I]... 
+  [17 Dynamic Programming I]...     
   [18 Dynamic Programming II]...
 
 ### Optional Content: DSA in C++ and Java

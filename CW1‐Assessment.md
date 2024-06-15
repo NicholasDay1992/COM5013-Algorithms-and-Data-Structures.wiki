@@ -21,3 +21,11 @@ You should give a brief introduction to your chosen scenario, including the key 
 
 ## Consider potential options (10 marks) 
 Given that there is no ‘best algorithm’ for every circumstance, consider and discuss a range of alternative choices your project. For example, consider how you will resolve collisions in a hash map; is it advantageous to use separate chaining, or open addressing? Alternatively, if you need to sort data, which algorithm is most suitable relevant to the size of data structure? Is Merge Sort appropriate for a list of 200 contacts? Vice versa, is Bubble Sort the best choice for a dataset of a million rows? Any sources cited in this report should be in Harvard Referencing style. Please refer to authoritative sources such as those listed in the **COM5013 Reading List**.
+
+## Identify correct performance of algorithms on data structures (15 marks)
+As you consider which data structures and algorithms to implement, you should consider a range of potential options. You should refer to typical operations with Big O notation measurements. This will enable easier comparison of these operations. Furthermore, you should also consider how performance can vary between the ‘best case’, ‘worst case’ and ‘average case’. Remember to use Harvard Referencing style when you cite sources that inform the discussion.
+
+## Justify your chosen selection of data structures and algorithms for your implementation (20 marks)
+As you consider alternative approaches, giving performance measurements in Big O terms, you should also consider how they would ‘fit’ with the context (ideas/features/requirements/environment/other factors) of your project.
+For example, a hash map may offer the fastest access to elements (assuming no collisions of course), however, your project scenario may not require maps or hashing functionality. Likewise, you may side with linked lists due to the need to insert and remove data from the middle of the data structure. These are examples of making choices based on your context. Not only is advantageous to think through your solution before development, but the ability to justify choices based on contextual factors is a valuable skill, which this assignment aims to develop. 
+

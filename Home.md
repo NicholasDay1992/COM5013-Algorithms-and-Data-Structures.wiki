@@ -39,7 +39,7 @@ Warming up and recapping the basics
 ### Optional Content: DSA in C++ and Java
 If you're looking for more content on other languages, here's some material from other courses:    
   [Java's Collections Framework](https://youtu.be/i1e11mKB1Ws?si=rzlOFH2j5uLIG2Td).   
-  [C++'s Standard Template Library]()
+  [C++'s Standard Template Library](https://youtu.be/PsGytjPRR6Y)
 
 
 

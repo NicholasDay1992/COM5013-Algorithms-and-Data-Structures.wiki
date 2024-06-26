@@ -8,6 +8,6 @@ In addition to our [COM5013 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Weiss, M.A. (2014). 4th ed. Data Structures and Algorithm Analysis in C++. Pearson. ISBN: 978-0133404180](https://www.pearson.com/en-us/subject-catalog/p/data-structures-and-algorithm-analysis-in-c/P200000003459/9780133404180). **Nick has an inspection copy of this book in his office. Please contact him if you wish to look at this book.**
 
-* [Jameson, S. (2009). Decision Mathematics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. ISBN: 978-1846908934](https://www.aectutors.co.uk/resources/resources-maths-alevel-old-specs/maths-a-level-text-ebooks) **It's possible that you may have taken this module with your A-level Maths, but if not, D1 and D2 are worth looking into as they apply maths to algorithms!**
+* [Jameson, S. (2009). Decision Mathematics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. ISBN: 978-1846908934](https://www.aectutors.co.uk/resources/resources-maths-alevel-old-specs/maths-a-level-text-ebooks) **D1 and D2 weren't as popular back when I did A-level maths (I did C1-4 and S1-2) but I was delighted to see that in D1 and D2 they have programming problems - definitely worth looking at the maths that underpins these algorithms!**
 
 Furthermore, also review Harvard's CS50 video lecture series: 

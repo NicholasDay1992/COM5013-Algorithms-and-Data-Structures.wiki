@@ -4,9 +4,13 @@ In addition to our [COM5013 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB).
 
-* [Cormen, T.H. Leiserson, C.E., Rivest, R.L., & Clifford, S. (2022). 4th Ed. Introduction to Algorithms. MIT Press.  ISBN: 978-0262046305](https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/) - **There are copies in BNU's library (3rd floor) of this book**
+* [Cormen, T.H. Leiserson, C.E., Rivest, R.L., & Clifford, S. (2022). 4th Ed. Introduction to Algorithms. MIT Press. ISBN: 978-0262046305](https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/) - **There are copies in BNU's library (3rd floor) of this book**
+
+* [Tuckfield, B. (2021). Dive Into Algorithms: A Pythonic Adventure for the Intrepid Beginner. No Starch Press. ISBN: 978-1718500686](https://www.amazon.co.uk/Algorithms-Adventurous-Bradford-Tuckfield/dp/1718500688/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=)
 
 * [Weiss, M.A. (2014). 4th ed. Data Structures and Algorithm Analysis in C++. Pearson. ISBN: 978-0133404180](https://www.pearson.com/en-us/subject-catalog/p/data-structures-and-algorithm-analysis-in-c/P200000003459/9780133404180). **Nick has an inspection copy of this book in his office. Please contact him if you wish to look at this book.**
+
+* [Sweigart, A. (2020). Beyond the Basic Stuff with Python: Best Practices for Writing Clean Code. IBSN: 978-1593279660](https://www.amazon.co.uk/Python-Beyond-Basics-Al-Sweigart-ebook/dp/B07S2N8Q48/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=).
 
 * [Jameson, S. (2009). Decision Mathematics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. ISBN: 978-1846908934](https://www.aectutors.co.uk/resources/resources-maths-alevel-old-specs/maths-a-level-text-ebooks) **D1 and D2 weren't as popular back when I did A-level maths (I did C1-4 and S1-2) but I was delighted to read that D1 and D2 feature programming problems - definitely worth looking at the maths that underpins these algorithms!**
 

@@ -15,10 +15,10 @@ In addition to our [COM5013 Lecture Recordings](https://www.youtube.com/playlist
 
 ### Optional Content: DSA in C++ and Java
 If you're looking for more content on other languages, here's some material from other courses:
-* [Java's Collections Framework](https://youtu.be/i1e11mKB1Ws?si=rzlOFH2j5uLIG2Td).   
-* [C++'s Standard Template Library](https://youtu.be/PsGytjPRR6Y)
 * [Weiss, M.A. (2014). 4th ed. Data Structures and Algorithm Analysis in C++. Pearson. ISBN: 978-0133404180](https://www.pearson.com/en-us/subject-catalog/p/data-structures-and-algorithm-analysis-in-c/P200000003459/9780133404180). **Nick has an inspection copy of this book in his office. Please contact him if you wish to look at this book.**
 * [Weiss, M.A. (2014). 3rd ed. Data Structures and Algorithm Analysis in Java. Pearson. ISBN: 978-0132576277.](https://www.amazon.co.uk/Data-Structures-Algorithm-Analysis-Java/dp/0132576279/ref=tmm_hrd_swatch_0?_encoding=UTF8&dib_tag=se&dib=eyJ2IjoiMSJ9.sDKyyHdvyPFoyuxFptSqmBlA7_N-5HrWeXsBZFVyKAd9-thM2MH4Cd4D1ue0VjJLQ_0ylxNYZqAX8UrDi2hoCW_aq4W7Qa-uqjPuOqdqLlHL33kTP1zKWgWXMPPV3HcDv9M_pQ8VBV6YSvTKXGvtl8QnD0xE_kyZLmfyKs2BjUGKHo0DYgfw_mCKdalvO6EuvfuD-UTHo67LWJdEWF6_ZTRSWkOnz9ifp9zdHVJo6hE.r7j0_3RaNsCxHefl5y2cIaJbK0HnAMZgQlsRrjfbams&qid=1723921789&sr=1-1)
+* [Java's Collections Framework](https://youtu.be/i1e11mKB1Ws?si=rzlOFH2j5uLIG2Td).   
+* [C++'s Standard Template Library](https://youtu.be/PsGytjPRR6Y)
 
 
 Furthermore, also review Harvard's CS50 video lecture series: 

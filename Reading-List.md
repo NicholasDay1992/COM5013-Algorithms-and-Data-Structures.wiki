@@ -21,4 +21,4 @@ If you're looking for more content on other languages, here's some material from
 * [C++'s Standard Template Library](https://youtu.be/PsGytjPRR6Y)
 
 
-Furthermore, also review Harvard's CS50 video lecture series: 
+Furthermore, also review Harvard's CS50 video lecture on [Algorithms](https://www.youtube.com/watch?v=jZzyERW7h1A)

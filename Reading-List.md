@@ -10,6 +10,8 @@ In addition to our [COM5013 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Sweigart, A. (2020). Beyond the Basic Stuff with Python: Best Practices for Writing Clean Code. IBSN: 978-1593279660](https://www.amazon.co.uk/Python-Beyond-Basics-Al-Sweigart-ebook/dp/B07S2N8Q48/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=).
 
+* [McDowell, G.L. (2015). 6th Ed. Cracking the Coding Interview: 189 Programming Questions and Solutions. CareerCup. ISBN: 978-0984782857](https://www.amazon.co.uk/Cracking-Coding-Interview-6th-Programming/dp/0984782850?ref_=ast_author_dp&dib=eyJ2IjoiMSJ9.w423_44m6tDkuvFzXtv0ovjRSNGSqHoHCtzdU9KzxvT0a1D8NdVRWNAenmkFv--Jf6Dvp8rRjIuTKejojS7KWvx0689x2j5geThaH8J6j-kiGmbNJMut3czwUlDRoKYJ0VLOSo4gwHMWhbZfnhmgVx5SJjZPBNbROZgFkiLAxeBMR9-gFpyA8CvlLViiT_nqPZUMdUgrr7W4XQW_jUdSwYh2ya3SyKiTDqgHhUoNw5A.Dl7XJzFbWpylWCv4H3e4_r960LJJD5D8Yzswik7oV84&dib_tag=AUTHOR)
+
 * [Jameson, S. (2009). Decision Mathematics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. ISBN: 978-1846908934](https://www.aectutors.co.uk/resources/resources-maths-alevel-old-specs/maths-a-level-text-ebooks) **D1 and D2 weren't as popular back when I did A-level maths (I did C1-4 and S1-2) but I was delighted to read that D1 and D2 feature programming problems - definitely worth looking at the maths that underpins these algorithms!**
 
 

@@ -7,7 +7,7 @@
 
 🎥 [COM5013 YouTube Playlist](https://www.youtube.com/playlist?list=PL9HfA4ZKbzikAtQu8kfS669DOMLwcogbP) 🎥
 
-### Python Warmup
+### Python Warmup + Flask Intro
 Warming up and recapping the basics   
   [01 Python Warmup I - OOP](https://youtu.be/CYGrc-Lcc8M).  
    [01 Python Flask Setup](https://youtu.be/JWb-m8rSND0)  

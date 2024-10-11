@@ -9,7 +9,7 @@
 
 ### Python Warmup + Flask Intro
 Warming up and recapping the basics   
-  [01 Python Warmup I - OOP](https://youtu.be/CYGrc-Lcc8M).  
+  [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG).  
    [01 Python Flask Setup](https://youtu.be/JWb-m8rSND0)  
   [02 Python Warmup II - Types](https://youtu.be/24blWJf9eYw)  
 

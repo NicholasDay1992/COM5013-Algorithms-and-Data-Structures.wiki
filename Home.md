@@ -11,7 +11,7 @@
 Warming up and recapping the basics   
   [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG).  
    [01 Python Flask Setup](https://youtu.be/JWb-m8rSND0)  
-  [02 Python Warmup II - Types](https://youtu.be/24blWJf9eYw)  
+  [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  
 
 ### Elementary Data Structures
   [03 Numpy Arrays](https://www.youtube.com/watch?v=Ob_BkERxOFk)  

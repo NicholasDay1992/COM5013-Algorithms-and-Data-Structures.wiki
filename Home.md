@@ -14,8 +14,8 @@ Warming up and recapping the basics
   [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  
 
 ### Elementary Data Structures
-  [03 Numpy Arrays](https://www.youtube.com/watch?v=Ob_BkERxOFk)  
-  [04 Linked Lists](https://www.youtube.com/watch?v=AGCwauR8Pfs).    
+  [03 Numpy Arrays]()  
+  [04 Linked Lists](https://youtu.be/w0oxcxj770o).    
   [05 Stacks](https://youtu.be/lutg9UZECz4).   
   [06 Queues](https://youtu.be/lutg9UZECz4).   
 

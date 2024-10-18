@@ -13,15 +13,17 @@ Warming up and recapping the basics
    [01 Python Flask Setup](https://youtu.be/JWb-m8rSND0)  
   [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  
 
-### Elementary Data Structures
+### Indexed Structures vs Referenced Structures 
   [03 Numpy Arrays](https://youtu.be/bSMg7RFFrGA)  
-  [04 Linked Lists](https://youtu.be/w0oxcxj770o).    
-  [05 Stacks](https://youtu.be/lutg9UZECz4).   
-  [06 Queues](https://youtu.be/lutg9UZECz4).   
+  [04 Linked Lists](https://youtu.be/w0oxcxj770o).  
 
 ### Algorithmic Complexity
-  [07 Complexity](https://www.youtube.com/watch?v=WoXdzBjkLSY)  
-  [08 Search & Sort](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
+  [05 Complexity](https://www.youtube.com/watch?v=WoXdzBjkLSY)  
+  [06 Search & Sort](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
+
+### Stacks, Queues and Heaps
+  [07 Stacks & Queues]()  
+  [08 Heaps]() 
 
 ### Hashing 
   [09 Hashing I - Chaining and Addressing](https://youtu.be/hWrMPeXrzaU)  

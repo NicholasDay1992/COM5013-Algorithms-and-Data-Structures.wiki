@@ -9,7 +9,7 @@
 
 ### Python Warmup + Flask Intro
 Warming up and recapping the basics   
-  [00 Welcome to COM5013](https://youtu.be/g0u1S87g4_w)
+  [00 Welcome to COM5013](https://youtu.be/g0u1S87g4_w).  
   [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG).  
    [01 Python Flask Setup](https://youtu.be/JWb-m8rSND0)  
   [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  

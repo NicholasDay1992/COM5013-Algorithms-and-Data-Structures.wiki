@@ -9,14 +9,14 @@
 
 ### Python Warmup + Flask Intro
 Warming up and recapping the basics   
-* [00 Welcome to COM5013](https://youtu.be/g0u1S87g4_w).  
-* [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG).  
-* [01 Flask Setup for Web Apps](https://youtu.be/JWb-m8rSND0)  
-* [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  
+* 🎥 [00 Welcome to COM5013](https://youtu.be/g0u1S87g4_w).  
+* 🎥 [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG).  
+* 🎥 [01 Flask Setup for Web Apps](https://youtu.be/JWb-m8rSND0)  
+* 🎥 [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  
 
 ### Indexed Structures vs Referenced Structures 
-* [03 Numpy Arrays](https://youtu.be/bSMg7RFFrGA)  
-* [04 Linked Lists](https://youtu.be/w0oxcxj770o).  
+* 🎥 [03 Numpy Arrays](https://youtu.be/bSMg7RFFrGA)  
+* 🎥 [04 Linked Lists](https://youtu.be/w0oxcxj770o).  
 
 ### Algorithmic Complexity
   [05 Complexity](https://www.youtube.com/watch?v=WoXdzBjkLSY)  

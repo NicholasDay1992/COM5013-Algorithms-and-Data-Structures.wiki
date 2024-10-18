@@ -11,7 +11,7 @@
 Warming up and recapping the basics   
 * 🎥 [00 Welcome to COM5013](https://youtu.be/g0u1S87g4_w).  
 * 🎥 [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG). 📝 [01 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/01%20Python%20Warmup/01%20Python%20Basics%20to%20OOP.ipynb)   
-* 🎥 [01 Flask Setup for Web Apps](https://youtu.be/JWb-m8rSND0) 📝 [01 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/01%20Python%20Warmup/01%20Python%20Flask.ipynb)  
+* 🎥 [1.5 Flask Setup for Web Apps](https://youtu.be/JWb-m8rSND0) 📝 [1.5 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/01%20Python%20Warmup/01%20Python%20Flask.ipynb)  
 * 🎥 [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec) 📝 [02 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/02%20Python%20Lists%2C%20Tuples%2C%20Sets%2C%20Dicts/02%20Python%20Data%20Structures.ipynb) 
 
 ### Indexed Structures vs Referenced Structures 

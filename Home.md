@@ -23,8 +23,8 @@ Warming up and recapping the basics
 * 🎥 [06 Search and Sorting Algorithms](https://youtu.be/EDlga-vpp4I) 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/06%20Sort%20and%20Search/06%20Search%20and%20Sort%20Algorithms.ipynb)
 
 ### Stacks, Queues and Heaps
-* 🎥 [07 Stacks & Queues]() 📝 [07 Notebook - Slides & Exercises]()
-* 🎥 [08 Heaps]() 📝 [08 Notebook - Slides & Exercises]()
+* 🎥 [07 Stacks & Queues]() 📝 [07 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/07%20Stacks%20and%20Queues/07%20Stacks%20and%20Queues.ipynb)
+* 🎥 [08 Heaps]() 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/08%20Heaps/08%20Heaps.ipynb)
 
 ### Hashing 
   [09 Hashing I - Chaining and Addressing](https://youtu.be/hWrMPeXrzaU)  

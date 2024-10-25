@@ -20,7 +20,7 @@ Warming up and recapping the basics
 
 ### Algorithmic Complexity
 * 🎥 [05 Asymptotic Complexity](https://youtu.be/rtUw8I6_Nvc) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/05%20Big%20O%20Notation/05%20Asymptotic%20Notation.ipynb) 
-* 🎥 [06 Search and Sorting Algorithms]() 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/06%20Sort%20and%20Search/06%20Search%20and%20Sort%20Algorithms.ipynb)
+* 🎥 [06 Search and Sorting Algorithms](https://youtu.be/EDlga-vpp4I) 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/06%20Sort%20and%20Search/06%20Search%20and%20Sort%20Algorithms.ipynb)
 
 ### Stacks, Queues and Heaps
   [07 Stacks & Queues]()  

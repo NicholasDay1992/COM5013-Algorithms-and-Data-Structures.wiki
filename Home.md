@@ -19,7 +19,7 @@ Warming up and recapping the basics
 * 🎥 [04 Linked Lists](https://youtu.be/w0oxcxj770o) 📝 [04 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/04%20Nodes%20and%20Linked%20Lists/04%20Python%20Linked%20Lists.ipynb) 
 
 ### Algorithmic Complexity
-* 🎥 [05 Asymptotic Complexity](https://www.youtube.com/watch?v=WoXdzBjkLSY) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/05%20Big%20O%20Notation/05%20Asymptotic%20Notation.ipynb) 
+* 🎥 [05 Asymptotic Complexity](https://youtu.be/rtUw8I6_Nvc) 📝 [05 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/05%20Big%20O%20Notation/05%20Asymptotic%20Notation.ipynb) 
 * 🎥 [06 Search and Sorting Algorithms]() 📝 [06 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/06%20Sort%20and%20Search/06%20Search%20and%20Sort%20Algorithms.ipynb)
 
 ### Stacks, Queues and Heaps

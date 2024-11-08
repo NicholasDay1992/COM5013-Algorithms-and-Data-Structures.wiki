@@ -33,13 +33,12 @@ Warming up and recapping the basics
 ### Trees and Graphs
 * 🎥 [11 Trees](https://youtu.be/Lvm1WAh5rJM)  📝 [11 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/11%20Trees%20and%20BSTs/11%20Trees.ipynb)
 * 🎥 [12 BFS & DFS](https://youtu.be/KbDNxRljbCY)  📝 [12 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/12%20Tree%20DFS%20and%20BFS/12%20DFS_BFS.ipynb) 
-  [13 Graphs I](https://youtu.be/Jit8gJkUGLs)   
-  [14 Graphs II - Dijkstra](https://youtu.be/KdhFq2-vKYM)   
-  [15 Graphs III - Bellman-Ford].   
+* [13 Graphs I](https://youtu.be/Jit8gJkUGLs)   
+* [14 Graphs II - Dijkstra, A*, Bellman-Ford](https://youtu.be/KdhFq2-vKYM)   
 
 ### Dynamic Programming
-  [16 Dynamic Programming I - Bellman's Principle of Optimality]...     
-  [17 Dynamic Programming II]...
+* [15 Dynamic Programming I - Bellman's Principle of Optimality]...     
+* [16 Dynamic Programming II]...
 
 ### Optional Content: DSA in C++ and Java
 If you're looking for more content on other languages, here's some material from other courses:    

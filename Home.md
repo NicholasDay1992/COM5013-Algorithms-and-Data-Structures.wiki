@@ -27,7 +27,7 @@ Warming up and recapping the basics
 * 🎥 [08 Heaps](https://youtu.be/ACNCyCbc3dc) 📝 [08 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/08%20Heaps/08%20Heaps.ipynb)
 
 ### Hashing 
-* 🎥 [09 Hashing I - Chaining and Addressing](https://youtu.be/hWrMPeXrzaU)  📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/09%20Hashing%20and%20Collisions/09%20Hashing%20and%20Collisions.ipynb)
+* 🎥 [09 Hashing I - Chaining and Addressing](https://youtu.be/biqWDKFONlY?si=EtGMLuLtYFzZDq5Z)  📝 [09 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/09%20Hashing%20and%20Collisions/09%20Hashing%20and%20Collisions.ipynb)
 * 🎥 [10 Hashing II - Cryptography](https://youtu.be/foYsAZMCsQo) 📝 [10 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/10%20Cryptographic%20Hashing/10%20Cryptographic%20Hashing.ipynb)
 
 ### Trees and Graphs

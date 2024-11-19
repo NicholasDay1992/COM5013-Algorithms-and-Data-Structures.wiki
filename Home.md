@@ -34,7 +34,7 @@ Warming up and recapping the basics
 * 🎥 [11 Trees](https://www.youtube.com/watch?v=GuZ3DWEmefM)  📝 [11 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/11%20Trees%20and%20BSTs/11%20Trees.ipynb)
 * 🎥 [12 BFS & DFS](https://youtu.be/1CDQwNkzY_8)  📝 [12 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/12%20Tree%20DFS%20and%20BFS/12%20DFS_BFS.ipynb) 
 * 🎥 [13 Graphs I](https://youtu.be/Jit8gJkUGLs) 📝 [13 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/13%20Graph%20Theory/13%20Graphs.ipynb) 
-* 🎥 [14 Graphs II - Dijkstra, A*, Bellman-Ford](https://youtu.be/KdhFq2-vKYM) 📝 [14 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/14%20Graph%20Path%20Finding/14%20Path%20Finding.ipynb)    
+* 🎥 [14 Graphs II - Dijkstra and A*](https://www.youtube.com/watch?v=r9mCUm71ki4) 📝 [14 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/14%20Graph%20Path%20Finding/14%20Path%20Finding.ipynb)    
 
 ### Dynamic Programming
 * 🎥 [15 Dynamic Programming I - Bellman's Principle of Optimality]... 📝 [15 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/15%20Dynamic%20Programming%20I/15%20Dynamic%20Programming%20I.ipynb)     

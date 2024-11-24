@@ -37,7 +37,7 @@ Warming up and recapping the basics
 
 ### Dynamic Programming
 * 🎥 [15 Dynamic Programming I - Bottom-Up vs Top-Down]() 📝 [15 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/15%20Dynamic%20Programming%20I/15%20Dynamic%20Programming%20I.ipynb)
-* 🎥 [16 Dynamic Programming II]() 📝 [16 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/16%20Dynamic%20Programming%20II/16%20Dynamic%20Programming%20Applications.ipynb)    
+* 🎥 [16 Dynamic Programming II]() 📝 [16 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/16%20Dynamic%20Programming%20II/16%20Dynamic%20Programming%20II.ipynb)    
 
 ### Optional Content: DSA in C++ and Java
 If you're looking for more content on other languages, here's some material from other courses:    

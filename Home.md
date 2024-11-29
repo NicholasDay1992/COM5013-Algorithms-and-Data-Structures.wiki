@@ -36,7 +36,7 @@ Warming up and recapping the basics
 * 🎥 [14 Graphs II - Dijkstra and A*](https://youtu.be/lkkvVBw2agc) 📝 [14 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/14%20Graph%20Path%20Finding/14%20Path%20Finding.ipynb)    
 
 ### Dynamic Programming
-* 🎥 [15 Dynamic Programming I - Bottom-Up vs Top-Down]() 📝 [15 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/15%20Dynamic%20Programming%20I/15%20Dynamic%20Programming%20I.ipynb)
+* 🎥 [15 Dynamic Programming I - Bottom-Up vs Top-Down](https://youtu.be/FMZKCqaDlrM) 📝 [15 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/15%20Dynamic%20Programming%20I/15%20Dynamic%20Programming%20I.ipynb)
 * 🎥 [16 Dynamic Programming II]() 📝 [16 Notebook - Slides & Exercises](https://github.com/NicholasDay1992/COM5013-Algorithms-and-Data-Structures/blob/main/16%20Dynamic%20Programming%20II/16%20Dynamic%20Programming%20II.ipynb)    
 
 ### Optional Content: DSA in C++ and Java
